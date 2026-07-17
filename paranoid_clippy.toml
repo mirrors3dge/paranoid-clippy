@@ -1,6 +1,6 @@
 [lints.rust]
 # crate
-missing_docs = "warn"
+missing_docs = "warn"              # allow if private package
 unused_crate_dependencies = "warn"
 
 [lints.clippy]

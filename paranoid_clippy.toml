@@ -1,11 +1,17 @@
+[lints.rust]
+# crate
+missing_docs = "warn"
+unused_crate_dependencies = "warn"
+
 [lints.clippy]
-# cargo
+# crate
 cargo_common_metadata = "warn"   # allow if private package
 multiple_crate_versions = "warn"
 negative_feature_names = "warn"
 redundant_feature_names = "warn"
 wildcard_dependencies = "warn"
 
+# code
 # paranoid clippy \o/
 alloc_instead_of_core = "warn"
 allow_attributes = "warn"
